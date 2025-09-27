@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Immortal Bank - About</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 1;
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 80px 20px;
+            text-align: left;
+        }
+
+        .content h1 {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+            margin-bottom: 20px;
+        }
+
+        .content h2 {
+            font-size: 1.8rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #fdbb2d;
+        }
+
+        .content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .content ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 20px;
+        }
+
+        .content ul li {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .content ul li::before {
+            content: '🔹';
+            position: absolute;
+            left: 0;
+            top: 5px;
+        }
+
+        .content .tagline {
+            font-style: italic;
+            font-size: 1.2rem;
+            text-align: center;
+            margin-top: 30px;
+            color: #fdbb2d;
+        }
+
+        .particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+
+        canvas {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li class="dropdown">
+                <a href="#">Account</a>
+                <div class="dropdown-content">
+                    <a href="#">Sign Up</a>
+                    <a href="sign_in.html">Sign In</a>
+                </div>
+            </li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="interest.html">Interest</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li class="active"><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+    <div class="background">
+        <div class="overlay"></div>
+        <div class="particles" id="particles-js"></div>
+        <div class="content">
+            <h1>About Immortal Bank</h1>
+            <p>Immortal Bank – where finance doesn’t just endure, it thrives through time. Dubbed the “bank of the future,” Immortal Bank is the perfect fusion of robust traditional finance and relentless technological innovation.</p>
+            <p>We don’t just help you save, invest, or transact – we partner with you on your journey to build the life you dream of, with unmatched stability, security, and flexibility.</p>
+            <h2>Our History</h2>
+            <p>The story of Immortal Bank began in 1899, amidst the upheavals of the industrial era. Starting as a small financial office in Europe, with a vision to “serve not just for today but for a hundred years hence,” Immortal Bank swiftly grew into an international financial icon.</p>
+            <p>Through two world wars, global financial crises, and the seismic shifts of the digital revolution, Immortal Bank has not only endured but flourished. This is not by chance, but through the trust of millions of customers and our guiding philosophy of “enduring with human values.”</p>
+            <h2>Mission & Vision</h2>
+            <ul>
+                <li><strong>Mission:</strong> Placing people at the heart of every financial decision.</li>
+                <li><strong>Vision:</strong> To be the pioneering global bank where every transaction is not just a number, but a step forward in life.</li>
+            </ul>
+            <p class="tagline">Immortal Bank – Enduring Values, Lasting Trust.</p>
+        </div>
+    </div>
+
+    <script src="particles.min.js"></script>
+    <script src="particles.js"></script>
+</body>
+</html>
